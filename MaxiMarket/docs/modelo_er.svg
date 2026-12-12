@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" font-family="Arial" font-size="13">
+    <rect width="800" height="560" fill="white"/>
+    <text x="400" y="24" text-anchor="middle" font-size="16" font-weight="bold">Modelo entidad-relación — MaxiMarket</text>
+    <rect x="40" y="40" width="250" height="72" fill="#f7f9fc" stroke="#1f3a56"/><rect x="40" y="40" width="250" height="26" fill="#1f3a56"/><text x="165.0" y="58" text-anchor="middle" fill="white" font-weight="bold">tipo_producto</text>
+    <text x="50" y="84">PK id_tipo</text>
+    <text x="50" y="106">descripcion (UQ)</text>
+    <rect x="40" y="230" width="250" height="72" fill="#f7f9fc" stroke="#1f3a56"/><rect x="40" y="230" width="250" height="26" fill="#1f3a56"/><text x="165.0" y="248" text-anchor="middle" fill="white" font-weight="bold">estado_producto</text>
+    <text x="50" y="274">PK id_estado</text>
+    <text x="50" y="296">descripcion (UQ)</text>
+    <rect x="40" y="420" width="250" height="116" fill="#f7f9fc" stroke="#1f3a56"/><rect x="40" y="420" width="250" height="26" fill="#1f3a56"/><text x="165.0" y="438" text-anchor="middle" fill="white" font-weight="bold">proveedor</text>
+    <text x="50" y="464">PK codigo</text>
+    <text x="50" y="486">rut (UQ)</text>
+    <text x="50" y="508">nombre</text>
+    <text x="50" y="530">telefono</text>
+    <rect x="470" y="60" width="250" height="292" fill="#f7f9fc" stroke="#1f3a56"/><rect x="470" y="60" width="250" height="26" fill="#1f3a56"/><text x="595.0" y="78" text-anchor="middle" fill="white" font-weight="bold">producto</text>
+    <text x="480" y="104">PK codigo</text>
+    <text x="480" y="126">FK id_tipo</text>
+    <text x="480" y="148">nombre</text>
+    <text x="480" y="170">marca</text>
+    <text x="480" y="192">precio_costo</text>
+    <text x="480" y="214">stock</text>
+    <text x="480" y="236">FK id_estado</text>
+    <text x="480" y="258">FK codigo_proveedor</text>
+    <text x="480" y="280">fecha_vencimiento (NULL)</text>
+    <text x="480" y="302">volumen (NULL)</text>
+    <text x="480" y="324">contenido_ml (NULL)</text>
+    <text x="480" y="346">subtipo</text>
+    <line x1="290" y1="100" x2="470" y2="130" stroke="#444"/><text x="296" y="94" font-weight="bold">1</text><text x="454" y="124" font-weight="bold">N</text>
+    <line x1="290" y1="290" x2="470" y2="172" stroke="#444"/><text x="296" y="284" font-weight="bold">1</text><text x="454" y="166" font-weight="bold">N</text>
+    <line x1="290" y1="480" x2="470" y2="240" stroke="#444"/><text x="296" y="474" font-weight="bold">1</text><text x="454" y="234" font-weight="bold">N</text>
+    <text x="30" y="545" font-size="12">1 = uno, N = muchos. Un proveedor tiene muchos productos; cada producto tiene un solo proveedor, un tipo y un estado.</text></svg>
