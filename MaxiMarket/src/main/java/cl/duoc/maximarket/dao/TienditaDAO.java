@@ -17,7 +17,7 @@ import java.sql.Types;
 import java.util.ArrayList;
 import java.util.List;
 
-public class TiendaDAOJDBC implements TiendaDAO {
+public class TienditaDAO implements TiendaDAO {
 
     private static final int TIPO_ALIMENTICIO = 1;
     private static final int TIPO_BEBIDA = 2;

@@ -1,7 +1,7 @@
 package cl.duoc.maximarket;
 
 import cl.duoc.maximarket.controller.TiendaController;
-import cl.duoc.maximarket.dao.TiendaDAOJDBC;
+import cl.duoc.maximarket.dao.TienditaDAO;
 import cl.duoc.maximarket.repository.TiendaRepository;
 import javafx.application.Application;
 import javafx.fxml.FXMLLoader;
@@ -14,7 +14,7 @@ public class App extends Application {
     public void start(Stage stage) throws Exception {
         // FLUJO INICIO 1: Launcher llama a App.start. Aquí se arman las capas de adentro hacia afuera:
         // DAO (JDBC) -> se inyecta al Repository -> el Repository se inyecta al controlador
-        TiendaRepository repository = new TiendaRepository(new TiendaDAOJDBC());
+        TiendaRepository repository = new TiendaRepository(new TienditaDAO());
 
         // FLUJO INICIO 2: el FXMLLoader lee la vista (main-view.fxml) y crea el controlador ya con su Repository;
         // después de cargar la vista llama al initialize() del controlador
