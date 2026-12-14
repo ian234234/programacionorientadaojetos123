@@ -13,7 +13,7 @@ public abstract class Producto implements GestionStock {
     private Proveedor proveedor;
     private boolean descuentoProveedor;
 
-    protected Producto(String codigo, String nombre, String marca, int precioCosto,
+    public Producto(String codigo, String nombre, String marca, int precioCosto,
                        int stock, Proveedor proveedor) {
         if (codigo == null || !codigo.trim().toUpperCase().matches("(ALI|BEB|LIM)\\d{3}")) {
             throw new IllegalArgumentException(
